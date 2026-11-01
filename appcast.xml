@@ -6,6 +6,18 @@
     <description>DockDash release updates</description>
     <language>en</language>
     <item>
+      <title>1.0.4</title>
+      <pubDate>Sun, 01 Nov 2026 11:42:44 -0500</pubDate>
+      <link>https://github.com/marcoue/DockDash-Support</link>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in DockDash 1.0.4
+
+- Fix: Defer Dock transfers while screen is locked</description>
+      <enclosure url="https://github.com/marcoue/DockDash-Support/releases/download/1.0.4_5/DockDash.dmg" length="3393104" type="application/octet-stream" sparkle:edSignature="DpNfjlnP3Z4t2oNs83rlru+vxEB3AX3Vxhnpy31l0GVtW9DmhP1UhVeDUMMOq5vfMhvXsUfS5BjzQQqODFxhBA==" />
+    </item>
+    <item>
       <title>1.0.3</title>
       <pubDate>Tue, 20 Oct 2026 21:04:54 -0400</pubDate>
       <link>https://github.com/marcoue/dockdash-support</link>
