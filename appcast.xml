@@ -6,6 +6,18 @@
     <description>DockDash release updates</description>
     <language>en</language>
     <item>
+      <title>1.0.5</title>
+      <pubDate>Wed, 11 Nov 2026 15:57:55 -0500</pubDate>
+      <link>https://github.com/marcoue/DockDash-Support</link>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in DockDash 1.0.5
+
+- Fix: App would not open at login</description>
+      <enclosure url="https://github.com/marcoue/DockDash-Support/releases/download/1.0.5_6/DockDash.dmg" length="3401021" type="application/octet-stream" sparkle:edSignature="wm1dZVkNqREcZBzvXMionraAfQCs0IvdZeJ4lx/dIIwlFBmkKKXkYTA8u4OTYbIYp2HoDXGPbI9WRnzBjWVIDQ==" />
+    </item>
+    <item>
       <title>1.0.4</title>
       <pubDate>Sun, 01 Nov 2026 11:42:44 -0500</pubDate>
       <link>https://github.com/marcoue/DockDash-Support</link>
