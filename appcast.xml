@@ -6,6 +6,18 @@
     <description>DockDash release updates</description>
     <language>en</language>
     <item>
+      <title>1.0.8</title>
+      <pubDate>Sun, 13 Dec 2026 11:36:06 -0500</pubDate>
+      <link>https://github.com/marcoue/DockDash-Support</link>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in DockDash 1.0.8
+
+Added a toggle to activate a check for updates automatically</description>
+      <enclosure url="https://github.com/marcoue/DockDash-Support/releases/download/1.0.8_9/DockDash.dmg" length="3439565" type="application/octet-stream" sparkle:edSignature="+XfQ3qyqjZ0oRZ8HP+/EFrmtgLDGJPCobgnYza8E840yp7XRu7VtSiDzyHbk/3Z66M8uTyrklen8NPkqv40FAw==" />
+    </item>
+    <item>
       <title>1.0.7</title>
       <pubDate>Sun, 13 Dec 2026 09:15:58 -0500</pubDate>
       <link>https://github.com/marcoue/DockDash-Support</link>
