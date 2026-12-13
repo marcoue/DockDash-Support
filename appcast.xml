@@ -6,6 +6,21 @@
     <description>DockDash release updates</description>
     <language>en</language>
     <item>
+      <title>1.0.7</title>
+      <pubDate>Sun, 13 Dec 2026 09:15:58 -0500</pubDate>
+      <link>https://github.com/marcoue/DockDash-Support</link>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in DockDash 1.0.7
+
+Fix: When DockDash stops protecting the Dock for safety reasons, it now tells you why and when.
+
+- The status shows the cause and the time protection stopped. This stays visible after relaunching, until you start protection again.
+- The safety-stop message is clearer: choose Lock Dock to Screen to start protection again.</description>
+      <enclosure url="https://github.com/marcoue/DockDash-Support/releases/download/1.0.7_8/DockDash.dmg" length="3429420" type="application/octet-stream" sparkle:edSignature="W4UwTOs5kQ6YT2G1LZQKItqb3m4rf5KYMuvrZUUIWF8Rd4OQNgX7NFb9L8qEr1eQgGYGPdPl2jxhUCxIxlQsCg==" />
+    </item>
+    <item>
       <title>1.0.6</title>
       <pubDate>Sat, 12 Dec 2026 09:22:44 -0500</pubDate>
       <link>https://github.com/marcoue/DockDash-Support</link>
