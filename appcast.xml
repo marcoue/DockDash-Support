@@ -6,6 +6,18 @@
     <description>DockDash release updates</description>
     <language>en</language>
     <item>
+      <title>1.0.9</title>
+      <pubDate>Mon, 14 Dec 2026 09:44:56 -0500</pubDate>
+      <link>https://github.com/marcoue/DockDash-Support</link>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## What’s New in DockDash 1.0.9
+
+Fix: Dock protection now continues after your Mac's displays wake from sleep while the screen is locked, instead of stopping and waiting for you to restart it.</description>
+      <enclosure url="https://github.com/marcoue/DockDash-Support/releases/download/1.0.9_10/DockDash.dmg" length="3442174" type="application/octet-stream" sparkle:edSignature="u872AfpVExVz+VTd9+wQH4K5FdSJJ+Zu4jM1PE/of5h4fiK7D2wUGnHeNKY2eZvpcpTmDnsmdD3AzKomqNtnAg==" />
+    </item>
+    <item>
       <title>1.0.8</title>
       <pubDate>Sun, 13 Dec 2026 11:36:06 -0500</pubDate>
       <link>https://github.com/marcoue/DockDash-Support</link>
